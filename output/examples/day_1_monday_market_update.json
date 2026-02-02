@@ -1,0 +1,48 @@
+{
+  "id": "post_20260203_mon_mkt",
+  "day": "Monday",
+  "date": "2026-02-03",
+  "post_type": "market_update",
+  "content_format": "carousel",
+  "caption": "30A Market Update \ud83d\udcca\n\nThe numbers are in, and here's what you need to know about our luxury coastal market this month...\n\n\ud83d\udcc8 Median list price on 30A: $2.1M (up 8% YoY)\n\ud83c\udfe0 Active inventory: 245 homes (down 12% from last year)\n\u23f1\ufe0f Average days on market: 58 days\n\nWhat does this mean for you?\n\nBUYERS: Limited inventory means competition is real. If you find your dream 30A home, be ready to move. I'm seeing multiple offers on well-priced properties.\n\nSELLERS: It's still a strong seller's market, especially for move-in ready homes in prime locations. Now is an excellent time to list.\n\nThe 30A lifestyle continues to attract discerning buyers from across the country. Our combination of pristine beaches, world-class dining, and unique communities is simply unmatched.\n\nQuestions about buying or selling on 30A? I'm always happy to chat. DM me or call/text (850) 502-7891 \ud83d\udcf1",
+  "hashtags": [
+    "#30ARealEstate",
+    "#MarketUpdate",
+    "#FloridaRealEstate",
+    "#LuxuryHomes",
+    "#RosemaryBeach",
+    "#AlysBeach",
+    "#GulfCoast",
+    "#BeachLife",
+    "#RealEstateMarket",
+    "#30A",
+    "#CoastalLiving",
+    "#InletBeach",
+    "#Seacrest",
+    "#HousingMarket",
+    "#SamNotte30A",
+    "#TheGardnerGroup",
+    "#RealEstateAgent",
+    "#FloridaHomes",
+    "#BeachHouse",
+    "#LuxuryLifestyle",
+    "#WaltonCounty"
+  ],
+  "hashtag_string": "#30ARealEstate #MarketUpdate #FloridaRealEstate #LuxuryHomes #RosemaryBeach #AlysBeach #GulfCoast #BeachLife #RealEstateMarket #30A #CoastalLiving #InletBeach #Seacrest #HousingMarket #SamNotte30A #TheGardnerGroup #RealEstateAgent #FloridaHomes #BeachHouse #LuxuryLifestyle #WaltonCounty",
+  "call_to_action": "DM me or call/text (850) 502-7891",
+  "location_tag": "30A, Florida",
+  "image_prompts": [
+    "Clean modern infographic background with subtle coastal theme, soft blue gradient reminiscent of ocean waves, minimalist design with space for text overlay showing $2.1M median price, professional trustworthy aesthetic, no actual text in image, light airy feel with subtle wave texture",
+    "Aerial view of 30A Florida coastline showing luxury beach communities, turquoise Gulf waters, white sand beaches, professional drone photography, real estate market concept",
+    "Professional real estate data visualization concept, clean desk with laptop showing market charts, coastal office setting, business professional aesthetic"
+  ],
+  "carousel_slides": [
+    "Slide 1: Hook - '30A Market Update - February 2026'",
+    "Slide 2: Median Price - '$2.1M median price (up 8% YoY)'",
+    "Slide 3: Inventory - '245 active listings (down 12%)'",
+    "Slide 4: Days on Market - '58 average days on market'",
+    "Slide 5: CTA - 'Questions? Let's chat'"
+  ],
+  "status": "ready",
+  "generated_at": "2026-02-02T16:00:00Z"
+}

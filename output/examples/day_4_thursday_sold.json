@@ -1,0 +1,50 @@
+{
+  "id": "post_20260206_thu_sold",
+  "day": "Thursday",
+  "date": "2026-02-06",
+  "post_type": "sold",
+  "content_format": "carousel",
+  "caption": "SOLD! \ud83c\udf89\ud83d\udd11\n\nAnother beautiful home finds its new owners!\n\nCongratulations to my amazing buyers on closing this stunning Alys Beach property. From our first conversation about what they were looking for, to walking through this home and seeing their faces light up, to handing over the keys today \u2013 this is why I do what I do.\n\nAlys Beach is such a special community. The architecture, the privacy, the pristine beaches... there's truly nothing else like it on 30A.\n\nTo my clients: Thank you for trusting me with this journey. Welcome to 30A! \ud83c\udf0a\n\nIf you're thinking about buying or selling on 30A, let's talk. Whether you're searching for your dream home or ready to make a move, I'm here to help.\n\nDM me or call/text (850) 502-7891",
+  "hashtags": [
+    "#JustSold",
+    "#AlysBeach",
+    "#30ARealEstate",
+    "#ClosingDay",
+    "#NewHomeowners",
+    "#LuxuryRealEstate",
+    "#FloridaRealEstate",
+    "#30A",
+    "#GulfCoast",
+    "#BeachLife",
+    "#Sold",
+    "#RealEstateAgent",
+    "#SamNotte30A",
+    "#TheGardnerGroup",
+    "#DreamHome",
+    "#CoastalLiving",
+    "#WaltonCounty",
+    "#LuxuryHomes",
+    "#RealEstateSold"
+  ],
+  "hashtag_string": "#JustSold #AlysBeach #30ARealEstate #ClosingDay #NewHomeowners #LuxuryRealEstate #FloridaRealEstate #30A #GulfCoast #BeachLife #Sold #RealEstateAgent #SamNotte30A #TheGardnerGroup #DreamHome #CoastalLiving #WaltonCounty #LuxuryHomes #RealEstateSold",
+  "call_to_action": "DM me or call/text (850) 502-7891",
+  "location_tag": "Alys Beach, Florida",
+  "listing": {
+    "mls_number": "MLS789012",
+    "address": "456 Alys Beach Drive",
+    "city": "Alys Beach",
+    "price": 3200000,
+    "bedrooms": 5,
+    "bathrooms": 5.5,
+    "square_feet": 4100,
+    "property_type": "Single Family",
+    "listing_status": "sold"
+  },
+  "image_prompts": [
+    "Elegant Alys Beach Florida home exterior, pristine white Bermuda-style architecture, green shutters, manicured landscaping, blue sky, golden hour light, professional real estate photography",
+    "SOLD sign with red ribbon in front of luxury white beach house, celebratory real estate concept, professional photography",
+    "Keys being handed over in front of beautiful coastal home, closing day celebration concept, warm and joyful mood"
+  ],
+  "status": "ready",
+  "generated_at": "2026-02-02T16:00:00Z"
+}

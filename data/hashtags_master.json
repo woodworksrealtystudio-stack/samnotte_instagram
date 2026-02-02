@@ -1,0 +1,217 @@
+{
+  "high_volume": {
+    "real_estate": [
+      "#RealEstate",
+      "#LuxuryHomes",
+      "#RealEstateAgent",
+      "#HouseHunting",
+      "#HomeForSale",
+      "#DreamHome",
+      "#NewListing",
+      "#JustListed",
+      "#Realtor",
+      "#HomeSweetHome",
+      "#LuxuryRealEstate",
+      "#RealEstateLife",
+      "#HomeOwnership",
+      "#Property"
+    ],
+    "florida": [
+      "#Florida",
+      "#FloridaRealEstate",
+      "#FloridaLiving",
+      "#FloridaLife",
+      "#SunshineState",
+      "#FloridaHomes",
+      "#VisitFlorida"
+    ],
+    "lifestyle": [
+      "#BeachLife",
+      "#CoastalLiving",
+      "#LuxuryLifestyle",
+      "#BeachHouse",
+      "#VacationHome",
+      "#GulfCoast",
+      "#BeachVibes",
+      "#OceanViews"
+    ]
+  },
+  "mid_tier": {
+    "regional": [
+      "#30A",
+      "#30AFlorida",
+      "#PanamaCityBeach",
+      "#Destin",
+      "#DestinFL",
+      "#EmeraldCoast",
+      "#GulfCoastLiving",
+      "#NWFlorida",
+      "#WaltonCounty",
+      "#SantaRosaBeach",
+      "#NorthwestFlorida"
+    ],
+    "property_types": [
+      "#BeachCondo",
+      "#LuxuryCondo",
+      "#WaterfrontHome",
+      "#GulfViewHome",
+      "#VacationRental",
+      "#InvestmentProperty",
+      "#BeachfrontProperty",
+      "#CoastalHome"
+    ]
+  },
+  "niche": {
+    "neighborhoods": [
+      "#RosemaryBeach",
+      "#RosemaryBeachFL",
+      "#AlysBeach",
+      "#AlysBeachFL",
+      "#Seacrest",
+      "#SeacrestBeach",
+      "#InletBeach",
+      "#InletBeachFL",
+      "#Seagrove",
+      "#SeagroveBeach",
+      "#WaterColor",
+      "#WaterColorFL",
+      "#Seaside",
+      "#SeasideFL",
+      "#Grayton",
+      "#GraytonBeach",
+      "#BlueMountainBeach",
+      "#Dune_Allen"
+    ],
+    "specific_30a": [
+      "#30ARealEstate",
+      "#30ARealtor",
+      "#30AHomes",
+      "#30ALuxury",
+      "#30ALifestyle",
+      "#30ABeaches",
+      "#30ALiving",
+      "#30ALife"
+    ]
+  },
+  "branded": [
+    "#SamNotte30A",
+    "#TheGardnerGroup",
+    "#SamNotteRealEstate",
+    "#SamNotteSells30A"
+  ],
+  "seasonal": {
+    "summer": [
+      "#SummerOn30A",
+      "#BeachSeason",
+      "#GulfCoastSummer",
+      "#SummerVacation",
+      "#SummerVibes"
+    ],
+    "winter": [
+      "#WinterEscape",
+      "#SnowbirdSeason",
+      "#FloridaWinter",
+      "#WinterGetaway"
+    ],
+    "spring": [
+      "#SpringBreak30A",
+      "#SpringOn30A",
+      "#SpringBreak",
+      "#SpringVacation"
+    ],
+    "fall": [
+      "#FallOn30A",
+      "#AutumnBeach",
+      "#FallVacation"
+    ],
+    "holiday": [
+      "#HolidaysOn30A",
+      "#30AHolidays",
+      "#CoastalChristmas",
+      "#BeachChristmas",
+      "#NewYearsOn30A"
+    ]
+  },
+  "content_specific": {
+    "just_listed": [
+      "#JustListed",
+      "#NewOnMarket",
+      "#ComingSoon",
+      "#NewListing",
+      "#ForSale",
+      "#HomesForSale"
+    ],
+    "sold": [
+      "#JustSold",
+      "#Sold",
+      "#ClosingDay",
+      "#NewHomeowners",
+      "#SoldByMe",
+      "#RealEstateSold"
+    ],
+    "pending": [
+      "#UnderContract",
+      "#Pending",
+      "#InEscrow",
+      "#ContractPending"
+    ],
+    "market_update": [
+      "#MarketUpdate",
+      "#RealEstateMarket",
+      "#HousingMarket",
+      "#MarketTrends",
+      "#RealEstateNews"
+    ],
+    "tips": [
+      "#BuyerTips",
+      "#SellerTips",
+      "#RealEstateTips",
+      "#FirstTimeBuyer",
+      "#HomeBuyingTips",
+      "#HomeSellingTips"
+    ],
+    "lifestyle": [
+      "#30ALife",
+      "#BeachLifestyle",
+      "#CoastalVibes",
+      "#GulfCoastLife",
+      "#BeachLiving"
+    ],
+    "open_house": [
+      "#OpenHouse",
+      "#OpenHouseWeekend",
+      "#HouseShowing"
+    ]
+  },
+  "engagement": [
+    "#HomeGoals",
+    "#HouseGoals",
+    "#InteriorDesign",
+    "#HomeDecor",
+    "#RealEstateGoals"
+  ],
+  "usage_guidelines": {
+    "reels": {
+      "count": "10-15 hashtags",
+      "focus": "Broader discovery tags, fewer niche"
+    },
+    "carousels": {
+      "count": "20-25 hashtags",
+      "focus": "Full strategy with mix of all categories"
+    },
+    "single_image": {
+      "count": "15-20 hashtags",
+      "focus": "Balanced mix"
+    },
+    "stories": {
+      "count": "3-5 hashtags",
+      "focus": "Only most relevant"
+    }
+  },
+  "notes": {
+    "first_hashtag": "Should be most relevant to specific content",
+    "branded_always": "Include at least 1-2 branded tags per post",
+    "location_specific": "Always include neighborhood hashtag when applicable",
+    "avoid": ["#FollowForFollow", "#LikeForLike", "#InstaGood (overused)"]
+  }
+}

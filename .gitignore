@@ -1,0 +1,46 @@
+# Environment
+.env
+*.env.local
+
+# Credentials
+credentials.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Output (generated content)
+output/posts/*
+output/calendar/*
+output/logs/*
+output/images/*
+!output/posts/.gitkeep
+!output/calendar/.gitkeep
+!output/logs/.gitkeep
+!output/images/.gitkeep
+
+# Keep examples
+!output/examples/
+
+# Data that changes
+data/post_history.json
+data/listings_input.json
+
+# Keep static data
+!data/hashtags_master.json
+!data/evergreen_bank.json
